@@ -1,0 +1,90 @@
+**mi_data**
+
+Properties
+
+* neurons: cell array of spike times in MS. --> We should change this to seconds like mine and add the extra n_timebase parameter option
+
+* n_timebase: either 'phase' or 'time' n--> add 'time_ms' and 'time_s' to be specific and to allow the default storage to be seconds. 
+
+* **obj_behav:** Behavioral data object. This is where we have to make a design choice. Do we want to behavior as a separate object, or do we want keep all the manipulating behavior in the mi_data class?
+
+* b_length: integer to indicate the number of points to keep for each behavioral cycle --> we have a difference in case here. 
+
+* b_windowOfInterest: same as bark-rach
+
+* b_startPhase: same as bark-rach
+
+* b_dataTransform: same as bark-rach
+
+* bFs: same
+
+* nFs: same
+
+***verbose:** level of output for progress and troubleshooting/debugging --> verbose is no longer in any of Rachel's functions, but I think we should add it back. 
+
+MISSING: 
+
+* behavior: this is replaced by obj_behav. This is where we need to make a design choice. But the design choice will need to be propogated through all of the analysis classes and subclasses.
+
+* cycleTimes: also replaced with obj_behav
+
+* reparamData: --> when we merge, we may want to change this so that we shuffle the indices of x and y together before we reparameterize, but this may hide the nonstationarity. We should discuss this. 
+
+* data_ref: This is useful for Rachel's purposes. 
+
+
+1. **Instantiator** `obj.mi_data(nFS,pFS,data_ref)`
+
+    Required Inputs
+
+    `nFs`: Sample frequency of the neural data
+
+    `pFs` : Sample Frequency of the behavioral data
+
+    Optional Inputs: none --> For this older version, the optional inputs are in their respective functions. None of the default properties of the mi_data class are specified in the instantiator function. I think we should move the defaults here, similarly to my code.
+
+    All this function does is set nFs and bFs. It sets all the other properties to empty arrays except verbose. 
+
+2. **add_spikes(obj, spike_times, varargin)**
+
+     Optional Inputs:
+
+    `n_timebase`
+
+    `spike_times`: The idea here was to set this up so that we could change obj.n_timebase using this function without adding new spikes. However, this function only works if you include spike_times as an input here. I think we should shift this function the bark-rach's version. 
+
+3. **`add_behavior(obj,behavior)`**
+
+    All this function does is take in the behavior and call the function `obj.set_behavior()`
+
+4. **`set_behavior(obj, varargin)`**
+
+    This function used to be similar to bark-rach's function `add_behavior()`. However, much of the old version is commented out because it is accommodated by the pressure cycles class. 
+
+    The entire part that segments the behavior into cycles is taken care of in the pressure cycles object, so this portion is commented out. 
+
+    Next, the property `b_timebase` is set. 
+
+    Something important here is that Bryce has line 172: `p.KeepUnmatched = true % allows for arguments that are not yet added to parser`. bark-rach changed the code in this function to just avoid this problem. We should be aware of whether we have issues with this and how we move things as we merge the code. 
+
+    Next, the properties `b_length`, `b_dataTransform`, and `b_startPhase`, `b_windowOfInterest` are set. 
+
+    So basically, in this version of the code, the only purpose of the function `set_behavior()` is to set the behavioral parameters. I have moved many of these parameters to the instantiator function. The two parameters that are set in the `add_behavior` function in my version are `b_startPhase` and `b_windowOfInterest`. 
+    
+
+5. `make_cycleTimes` : commented out- obsolete here. 
+
+6. `filterBehavior(obj, behavior, cycleFreq, filterFreq)`
+
+    This function filters the behavior using Gaussian smoothing. When I looked more closely at what the Gaussian smoothing function was doing, it was difficult for me to have a firm understanding of how this smoothing was affecting the data --> it was causing large changes in amplitude. I changed this function in my code to use the matlab function LPF. I think we should change this to what I have. 
+
+7. `getTiming(obj, dataNum)`
+
+    This function takes all the spike times from the neuron corresponding to data num. It also pulls the cycle times from the `obj.obj_behav.cycleTimes`. It multiplies these times by 1000 to match the units of the spike times. 
+
+    **CHANGE:** So we will need to resolve how we want to store our cycle times. Should they be stored in the behavior object or in the data object. We will also need to resolve how we calculate the cycle times. I think at the very least, at the level of the objects, we should store everything in seconds and convert to MS using parameters like `n_timebase`. 
+
+
+
+    
+    
