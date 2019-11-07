@@ -82,8 +82,25 @@ MISSING:
 
     This function takes all the spike times from the neuron corresponding to data num. It also pulls the cycle times from the `obj.obj_behav.cycleTimes`. It multiplies these times by 1000 to match the units of the spike times. 
 
-    **CHANGE:** So we will need to resolve how we want to store our cycle times. Should they be stored in the behavior object or in the data object. We will also need to resolve how we calculate the cycle times. I think at the very least, at the level of the objects, we should store everything in seconds and convert to MS using parameters like `n_timebase`. 
+    **CHANGE:** So we will need to resolve how we want to store our cycle times. Should they be stored in the behavior object or in the data object. We will also need to resolve how we calculate the cycle times. This change is going to need to be propogated through to the analysis classes. I think at the very least, at the level of the objects, we should store everything in seconds and convert to MS using parameters like `n_timebase`. In Bryce's version, cycle times are stored just as a vector within the obj.obj_behav.cycleTimes. In my version, they are stored as within a cell array in `obj.cycleTimes`. In my version, I document the peak times and the corresponding peak value in case we wanted to use the peak value to omit any cycles. This is going to need to be a discussion. 
 
+    For the most part, beginning here, the functions follow similar logic. 
+    
+    **Note:** when Bryce's function iterates through cycle_ts, it uses `size(cycle_ts, 1)`. Mine uses `length(cycle_ts)`. I switched to this for my function because this way it works no matter which dimension is the longer dimension for the cycles. 
+
+    The `phase` switch is the same. The `time` switch is the same as my `time_s`. My code has a `time_ms` switch. Again, there is a difference in how the spike times are stored in the first place between our functions. 
+
+8. `getCount(obj, dataNum)`
+
+     Similarly to `getTiming`, this function takes the spike times and cycle times from the data object. 
+
+    **Note:** The discrepancy between Bryce and my code that was present in `getTiming` about how to get cycleTimes is also present here. 
+
+    This function follows a similar protocol to `getTiming`. When it iterates through cycles, my code uses the `length(cycle_ts)` function, but Bryce's code uses the `size(cycle_ts, 1)` function. 
+
+9. `processBehavior()`
+
+    Conceptually, my version and Bryce's version are the same. I have done some troubleshooting and cleaned up my version from a previous version of this code. The purpose of this function is to process the behavior that we will eventually send through the MI analysis. I think we should keep my version of this code. This function is called in each analysis class that deals with behavior. But as long as we keep track of how the data is stored in this class and how the data is processed in each function, we should be good to go. We will likely want to do a second sanity check after the merging happens. 
 
 
     
