@@ -6,6 +6,8 @@ Properties
 
 Methods
 
+**Note:** There doesn't seem to be an instantiator for this class. We should make an instantiator. I should consider how classes and subclasses interact here. 
+
 1. `set_source(obj,obj_files)`
 
     This sets the obj.raw_source property. 
