@@ -32,6 +32,8 @@ Methods
 
     Next, the function looks for cycles that are too long or too short using the function `bad_cycle = find(isoutlier(cycle_len) ==1)`. 
 
+    **Note:** We should consider how the code is handling cycles that are taken out at this stage. If cycles are represented as onset times, then we probably just end up with some cycles that are too long. I think we should use cycle onset and offset times. 
+
     Next, `if obj.verbose > 2`, then a plot of the processed pressure cycles is made. 
 
     Next, an empty matrix of nan values is generated of dimension (nCycles, max(cycle_len)). 
