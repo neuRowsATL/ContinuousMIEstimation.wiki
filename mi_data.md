@@ -70,6 +70,8 @@ MISSING:
     Next, the properties `b_length`, `b_dataTransform`, and `b_startPhase`, `b_windowOfInterest` are set. 
 
     So basically, in this version of the code, the only purpose of the function `set_behavior()` is to set the behavioral parameters. I have moved many of these parameters to the instantiator function. The two parameters that are set in the `add_behavior` function in my version are `b_startPhase` and `b_windowOfInterest`. 
+
+    **Note:** This will be one of the most challenging parts to consider --> How do we want mi_data and mi_data_behavior to interface with each other? Do we want the behavioral properties to live in mi_data? We want users to have to edit as little as possible. Ideally, I would like all the behavioral storage to live in the mi_data_behavior/pressure class, but I would like to be able to interface with the parameters for processing behavior at the level of mi_data. At somepoint we will have to make some assumptions about how the data is processed, and we won't be able to anticipate everything. 
     
 
 5. `make_cycleTimes` : commented out- obsolete here. 
