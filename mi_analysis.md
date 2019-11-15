@@ -1,4 +1,4 @@
-Properties: 
+**PROPERTIES**
 
 * `vars`: vector of integers
 
@@ -11,7 +11,7 @@ Properties:
 * `notes` indicates how much data has been omitted
 
 
-Functions
+**FUNCTIONS**
 
 1. Instantiator
 
