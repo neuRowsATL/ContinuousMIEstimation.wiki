@@ -8,18 +8,14 @@
 
 `sim_manager` : reference to sim manager object
 
-`notes` indicates how much data has been omitted
+`notes`: indicates how much data has been omitted
 
 
 **FUNCTIONS**
 
 `mi_analysis()`
 
-     
-
 `buildMIs()`
-
-     
 
 `calcMIs()`
 
