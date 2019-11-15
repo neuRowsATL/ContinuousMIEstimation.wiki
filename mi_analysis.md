@@ -11,7 +11,7 @@
 `notes`: indicates how much data has been omitted
 
 
-**FUNCTIONS**
+**METHODS**
 
 `mi_analysis()`
 
