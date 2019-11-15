@@ -8,7 +8,7 @@
 
 `verbose`: boolean flag used to track progress and errors
 
-**FUNCTIONS** 
+**METHODS** 
 
 `obj = mi_data_behvavior(varargin)`
 
