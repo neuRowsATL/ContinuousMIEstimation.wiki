@@ -1,21 +1,18 @@
-This class is designed to specifically process our data.
-
-Properties
+**PROPERTIES**
 
 * This class currently has no properties specified, but it inherits from mi_data_behavior. So the behavior functions are filled in here. 
 
-Methods
+**METHODS**
 
 
-1. `set_source(obj,obj_files)`
+`set_source(obj,obj_files)`
 
     This sets the obj.raw_source property. 
 
-2. `calc_cycles(obj, method)`
+`calc_cycles(obj, method)`
 
     
-
-3. `r = get_feature(obj, format)` 
+`r = get_feature(obj, format)` 
 
     
     
