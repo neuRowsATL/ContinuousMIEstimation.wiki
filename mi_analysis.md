@@ -13,14 +13,14 @@
 
 **FUNCTIONS**
 
-1. Instantiator
+`mi_analysis()`
 
      
 
-2. buildMIs()
+`buildMIs()`
 
      
 
-3. calcMIs()
+`calcMIs()`
 
     
