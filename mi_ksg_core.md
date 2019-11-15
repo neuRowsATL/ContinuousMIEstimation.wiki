@@ -1,44 +1,34 @@
-We end up with one core object for each mi_estimate subgroup
+**PROPERTIES**
+`verbose`: for debugging purposes
 
-Properties
+`x`: matrix of x data
 
-* `verbose` -for debugging purposes
+`y`: matrix of y data
 
-* `x` - matrix of x data
+`k_values`: k values for running the estimates on
 
-* `y`- matrix of y data
+`mi_data`: MI value, error estimate, data fraction, k_value
 
-* `k_values` - k values for running the estimates on
+`opt_k`: Optimized k-value. If -1, only runs MI calculation without any error estimate
 
-* `mi_data` - MI value, error estimate, data fraction, k_value
+`data_fracs = 10`: The number of data fractions to go through 
 
-* `opt_k` Optimized k-value. If -1, only runs MI calculation without any error estimate
-
-* `data_fracs = 10` The number of data fractions to go through 
-
-* `sim_obj` - sim manager object
+`sim_obj`: sim manager object
 
 
-Methods
+**METHODS**
 
-1. Instantiator
+`mi_ksg_core()`
 
-    These are the same for Bryce and my versions of the code. All of the properties are set here except data_fracs. Additionally, there is a call to `obj.add_sim(sim_obj, obj)` to add the new core object to the sim_manager list.
+`r = get_core_dataset(obj, append)`
 
-    **Note:** We should switch the way inputs are given to this function and use inputParser, but this is not a big deal, and we can do this later. 
+`set_core_data(obj, dataset, append)`
 
-2. `r = get_core_dataset(obj, append)`
-
-3. `set_core_data(obj, dataset, append)`
-
-
-3. `r = get_mi(obj, k, errThreshold)`
+`r = get_mi(obj, k, errThreshold)`
  
+`r = find_k_value(obj)`
 
-4. `r = find_k_value(obj)`
-    I'm skipping this function because we decided that we don't have a good way to optimize the k value yet. 
-
-5. `r = fractionate_data(obj, k)`
+`r = fractionate_data(obj, k)`
 
 
 
