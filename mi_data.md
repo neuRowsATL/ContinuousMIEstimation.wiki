@@ -1,12 +1,12 @@
 **PROPERTIES**
 
-`neurons` cell array of spike times in MS.
+`neurons`: cell array of spike times in MS.
 
-`n_timebase` either 'phase' or 'time'
+`n_timebase`: either 'phase' or 'time'
 
-`obj_behav` Behavioral data object.
+`obj_behav`: Behavioral data object.
 
-`b_length` integer to indicate the number of points to keep for each behavioral cycle 
+`b_length`: integer to indicate the number of points to keep for each behavioral cycle 
 
 `b_windowOfInterest`
 
@@ -18,7 +18,7 @@
 
 `nFs`
 
-`verbose` level of output for progress and troubleshooting/debugging 
+`verbose`: level of output for progress and troubleshooting/debugging 
 
 MISSING: 
 
