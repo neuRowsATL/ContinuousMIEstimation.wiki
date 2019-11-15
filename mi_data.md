@@ -63,15 +63,13 @@ MISSING:
 `filterBehavior(obj, behavior, cycleFreq, filterFreq)`
 
 
-7. `getTiming(obj, dataNum)`
+`getTiming(obj, dataNum)`
 
-     
 
-8. `getCount(obj, dataNum)`
+`getCount(obj, dataNum)`
 
-      
 
-9. `processBehavior()`
+`processBehavior()`
 
      
 
