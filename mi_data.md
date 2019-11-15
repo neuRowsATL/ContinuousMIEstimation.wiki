@@ -31,7 +31,7 @@ MISSING:
 `data_ref`
 
 
-**FUNCTIONS**
+**METHODS**
 
 `mi_data(nFS,pFS,data_ref)`
 
