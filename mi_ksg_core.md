@@ -1,3 +1,10 @@
+At the core of the library are two classes that manage the bookkeeping of mutual information estimates and the actual running of the Kraskov-Grassberger-Stoegbauer algorithm to estimate entropy.
+
+## mi_ksg_sims
+
+
+## mi_ksg_core
+
 **PROPERTIES**
 
 `verbose`: for debugging purposes
