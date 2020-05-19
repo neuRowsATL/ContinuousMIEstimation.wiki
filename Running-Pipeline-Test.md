@@ -1,0 +1,1 @@
+These will be details of how to run the pipeline test and what types of results to expect.
