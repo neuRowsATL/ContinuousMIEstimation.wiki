@@ -1,3 +1,6 @@
+The default class for behavioral data provides a shell of methods and properties to calculate cycle times and store behavioral cycle data.
+
+## mi_data_behavior
 **PROPERTIES**
 
 `raw_source`: array or struct of raw files and data information 
