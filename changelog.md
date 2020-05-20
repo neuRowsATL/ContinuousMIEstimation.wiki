@@ -1,4 +1,4 @@
-> This changelog reflects edits that have been pushed to the master branch
+> This changelog reflects edits that have been pushed to the master branch unless otherwise noted
 
 ### v3.x.[latest]
 * Updated k-value selection method
