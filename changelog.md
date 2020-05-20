@@ -1,3 +1,5 @@
+> This changelog reflects edits that have been pushed to the master branch
+
 ### v3.x.[latest]
 * Updated k-value selection method
 * Edited check for cycle spike counts to avoid error of dropping outlier cycles
