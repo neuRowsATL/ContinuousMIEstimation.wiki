@@ -1,5 +1,8 @@
 > This changelog reflects edits that have been pushed to the master branch unless otherwise noted
 
+### v2.0.3 'dev'
+* Refined k-value selection method: audits only necessary if recommended by algorithm.
+
 ### v2.0.2 `dev`
 * Updated k-value selection method
 * Updated calc_isi_isi to support new version of pipeline (previously incomplete)
