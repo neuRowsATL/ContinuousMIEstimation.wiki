@@ -5,13 +5,23 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 `vars`: vector of integers
 
-`objData` : reference to which data object to pull from 
+`varNames`: indicates which data(s) to pull
 
-`arrMIcore`: Reference to MI core object
+`objData`: reference to which data object to pull from
 
-`sim_manager` : reference to sim manager object
+`objBehav`: reference to which behavior object to pull from (optional) 
 
-`notes`: indicates how much data has been omitted
+`arrMIcore`: reference to MI core object
+
+`sim_manager`: reference to sim manager object
+
+`append`: specify whether to re-run analysis or just for k-values that have not been previously included
+
+`verbose`: level of output for progress and troubleshooting/debugging 
+
+`notes`: indicates how much data has been omitted (optional)
+
+`reparam`: indicates whether to re-parameterize 
 
 
 **METHODS**
@@ -21,6 +31,10 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 `buildMIs()`
 
 `calcMIs()`
+
+`getMIs()`
+
+`r = returnMIs()`
 
 
 # Inherited Classes
