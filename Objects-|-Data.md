@@ -3,73 +3,50 @@ The Data class is used as an API for customized data formats and processing. Bec
 ## mi_data
 **PROPERTIES**
 
-`neurons`: cell array of spike times in MS.
+`ID`: unique identifier for data object
 
-`n_timebase`: either 'phase' or 'time'
+`data`: array of data
 
-`obj_behav`: Behavioral data object.
-
-`b_length`: integer to indicate the number of points to keep for each behavioral cycle 
-
-`b_windowOfInterest`
-
-`b_startPhase`
-
-`b_dataTransform`
-
-`bFs`
-
-`nFs`
+`Fs`: sampling rate in Hz
 
 `verbose`: level of output for progress and troubleshooting/debugging 
 
-MISSING: 
-
-`behavior` 
-
-`cycleTimes`
-
-`reparamData`
-
-`data_ref`
-
-
 **METHODS**
 
-`mi_data(nFS,pFS,data_ref)`
+`obj = mi_data(ID, varargin)`: Default constructor for mi_data object
 
     **Required Inputs**
 
-    `nFs`: Sample frequency of the neural data
-
-    `pFs` : Sample Frequency of the behavioral data
-
-    All this function does is set nFs and bFs. It sets all the other properties to empty arrays except verbose. 
-
-`add_spikes(obj, spike_times, varargin)`
-
-     Optional Inputs:
-
-    `n_timebase`
-
-    `spike_times`
-
-`add_behavior(obj,behavior)`
-
-    All this function does is take in the behavior and call the function `obj.set_behavior()`
-
-`set_behavior(obj, varargin)` 
+    `ID`: unique identifier for data object
     
+    **Optional Inputs**
+    
+    `verbose`: Defaults to one for obj.b_Length
 
-`make_cycleTimes` : commented out- obsolete here. 
+     Initializes obj.data to be an empty struct and obj.Fs to -1 until obj.add_data(...) is called.
 
-`filterBehavior(obj, behavior, cycleFreq, filterFreq)`
+`add_data(obj, data, dataInfo, Fs, varargin)`: Method for adding data to the mi_data object
 
+    **Required Inputs**
 
-`getTiming(obj, dataNum)`
+    `data`: data matrix containing the appropriate data type
 
+    `dataInfo`: String containing the file name
 
-`getCount(obj, dataNum)`
+    `Fs`: sampling frequency of the data in Hz > 0
 
+    **Optional Inputs**
 
-`processBehavior()`
+    `dataName`: string containing name for the data. Cannot start with a number, defaults to empty string
+
+`r = get_data(obj, varargin)`: Method that returns obj.data of the mi_data object
+
+    **Optional Inputs**
+
+    `name`: string/char used to name the output. defaulted to 'noname'.
+
+# INHERITED CLASSES
+
+## [mi_data_behavior](https://github.com/neuRowsATL/ContinuousMIEstimation/wiki/Objects-%7C-Behavior-Data)
+
+## [mi_data_neural](https://github.com/neuRowsATL/ContinuousMIEstimation/wiki/Objects-%7C-Neural-Data)
