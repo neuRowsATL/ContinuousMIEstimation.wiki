@@ -13,9 +13,9 @@ The default neural data class takes an array of spike times and interfaces with 
 
 **METHODS**
 
-`obj = mi_data_neural(ID, varargin)`: same as mi_data constructor
+`obj = mi_data_neural(ID, varargin)`
 
-`add_spikes(obj, data, dataInfo, Fs, varargin)`: same as mi_data.add_data()
+`add_spikes(obj, data, dataInfo, Fs, varargin)`
 
 `r = get_spikes(obj, varargin)`: returns the spike data
 
