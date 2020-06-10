@@ -3,38 +3,55 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 ## mi_analysis
 **PROPERTIES**
 
-`vars`: vector of integers
-
 `varNames`: indicates which data(s) to pull
 
-`objData`: reference to which data object to pull from
+`objData`: reference to which data object to pull from 
 
-`objBehav`: reference to which behavior object to pull from (optional) 
+`objBehav`: reference to which behaviour object to pull from (optional)
 
-`arrMIcore`: reference to MI core object
+`arrMIcore`: reference to to MIcore object
 
-`sim_manager`: reference to sim manager object
+`sim_manager`: reference to the sim_manager object
 
 `append`: specify whether to re-run analysis or just for k-values that have not been previously included
 
-`verbose`: level of output for progress and troubleshooting/debugging 
+`verbose`: level of output for progress and troubleshooting/debugging
 
 `notes`: indicates how much data has been omitted (optional)
 
 `reparam`: indicates whether to re-parameterize 
 
-
 **METHODS**
 
-`mi_analysis()`
+`obj = mi_analysis(objData, objBehav, varNames, varargin)`: Default constructor mi_analysis object
 
-`buildMIs()`
+    **REQUIRED INPUTS**
 
-`calcMIs()`
+    `objData`: reference to mi_data object
 
-`getMIs()`
+    `objBehav`: reference to mi_data object. Specified to be a behaviour type data object 
 
-`r = returnMIs()`
+    `varNames`: cell array of strings
+
+    `append`: logical value, defaulted to true
+
+    `verbose`: integer value, defaulted to 1  
+
+    `reparam`: integer value, defaulted to 2 
+
+    Initializes an empty arrMIcore and sim_manager.
+
+`buildMIs(obj, mi_data)`: Populates the arrMIcore given a data object
+
+    **Required Inputs**
+    
+    `mi_data`: data used to populate the arrMIcore
+
+`calcMIs(obj)`: calls run_sims() on the obj.sim_manager
+
+`getMIs(obj)`: retrieves MI values from the core object and stores them in arrMICore
+
+`r = returnMIs(obj)`: Returns the MI estimates and error in r.mi and r.err
 
 
 # Inherited Classes
