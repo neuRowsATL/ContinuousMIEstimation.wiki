@@ -1,7 +1,7 @@
 The Data class is used as an API for customized data formats and processing. Because different experiments use different data formats, the Data class is intended to provide the flexibility to pre-process data from any format and to interface with the rest of the mutual information library.
 
-## mi_data
-**PROPERTIES**
+# mi_data
+### PROPERTIES
 
 `ID`: unique identifier for data object
 
@@ -11,19 +11,15 @@ The Data class is used as an API for customized data formats and processing. Bec
 
 `verbose`: level of output for progress and troubleshooting/debugging 
 
-**METHODS**
+### METHODS
 
-`obj = mi_data(ID, varargin)`: Default constructor for mi_data object
+#### obj = mi_data(ID, varargin)
 
-### Required Inputs
+* `ID`: unique identifier for data object
 
-`ID`: unique identifier for data object
-    
-### Optional Inputs
-    
-`verbose`: Defaults to one for obj.b_Length
+* `verbose` (optional): Defaults to one for obj.b_Length
 
-Initializes obj.data to be an empty struct and obj.Fs to -1 until obj.add_data(...) is called.
+> Default constructor for mi_data object. Initializes obj.data to be an empty struct and obj.Fs to -1 until obj.add_data(...) is called.
 
 `add_data(obj, data, dataInfo, Fs, varargin)`: Method for adding data to the mi_data object
 
