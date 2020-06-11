@@ -15,15 +15,15 @@ The Data class is used as an API for customized data formats and processing. Bec
 
 `obj = mi_data(ID, varargin)`: Default constructor for mi_data object
 
-    **Required Inputs**
+**Required Inputs**
 
-    `ID`: unique identifier for data object
+`ID`: unique identifier for data object
     
-    **Optional Inputs**
+**Optional Inputs**
     
-    `verbose`: Defaults to one for obj.b_Length
+`verbose`: Defaults to one for obj.b_Length
 
-     Initializes obj.data to be an empty struct and obj.Fs to -1 until obj.add_data(...) is called.
+Initializes obj.data to be an empty struct and obj.Fs to -1 until obj.add_data(...) is called.
 
 `add_data(obj, data, dataInfo, Fs, varargin)`: Method for adding data to the mi_data object
 
