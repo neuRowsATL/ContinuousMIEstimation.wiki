@@ -15,11 +15,11 @@ The Data class is used as an API for customized data formats and processing. Bec
 
 `obj = mi_data(ID, varargin)`: Default constructor for mi_data object
 
-**Required Inputs**
+***Required Inputs***
 
 `ID`: unique identifier for data object
     
-**Optional Inputs**
+***Optional Inputs***
     
 `verbose`: Defaults to one for obj.b_Length
 
@@ -27,23 +27,23 @@ Initializes obj.data to be an empty struct and obj.Fs to -1 until obj.add_data(.
 
 `add_data(obj, data, dataInfo, Fs, varargin)`: Method for adding data to the mi_data object
 
-    **Required Inputs**
+***Required Inputs***
 
-    `data`: data matrix containing the appropriate data type
+`data`: data matrix containing the appropriate data type
 
-    `dataInfo`: String containing the file name
+`dataInfo`: String containing the file name
 
-    `Fs`: sampling frequency of the data in Hz > 0
+`Fs`: sampling frequency of the data in Hz > 0
 
-    **Optional Inputs**
+***Optional Inputs***
 
-    `dataName`: string containing name for the data. Cannot start with a number, defaults to empty string
+`dataName`: string containing name for the data. Cannot start with a number, defaults to empty string
 
 `r = get_data(obj, varargin)`: Method that returns obj.data of the mi_data object
 
-    **Optional Inputs**
+**Optional Inputs**
 
-    `name`: string/char used to name the output. defaulted to 'noname'.
+`name`: string/char used to name the output. defaulted to 'noname'.
 
 # INHERITED CLASSES
 
