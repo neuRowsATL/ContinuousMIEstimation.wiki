@@ -3,13 +3,10 @@ The Data class is used as an API for customized data formats and processing. Bec
 # mi_data
 ### PROPERTIES
 
-`ID` - unique identifier for data object
-
-`data` - array of data
-
-`Fs` - sampling rate in Hz
-
-`verbose` - level of output for progress and troubleshooting/debugging 
+* `ID` - unique identifier for data object
+* `data` - array of data
+* `Fs` - sampling rate in Hz
+* `verbose` - level of output for progress and troubleshooting/debugging 
 
 <br />
 
