@@ -11,6 +11,7 @@ The Data class is used as an API for customized data formats and processing. Bec
 
 `verbose` - level of output for progress and troubleshooting/debugging 
 
+<br />
 
 ### METHODS
 
@@ -22,6 +23,7 @@ The Data class is used as an API for customized data formats and processing. Bec
 
 > Default constructor for mi_data object. Initializes obj.data to be an empty struct and obj.Fs to -1 until obj.add_data(...) is called.
 
+<br />
 
 #### add_data(obj, data, dataInfo, Fs, varargin)
 
@@ -35,6 +37,7 @@ The Data class is used as an API for customized data formats and processing. Bec
 
 > Method for adding data to the mi_data object.
 
+<br />
 
 ### r = get_data(obj, varargin)
 
@@ -42,6 +45,7 @@ The Data class is used as an API for customized data formats and processing. Bec
 
 > Method that returns obj.data of the mi_data object.
 
+<br />
 
 # INHERITED CLASSES
 
