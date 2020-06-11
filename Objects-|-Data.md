@@ -20,7 +20,6 @@ The Data class is used as an API for customized data formats and processing. Bec
 > Default constructor for mi_data object. Initializes obj.data to be an empty struct and obj.Fs to -1 until obj.add_data(...) is called.
 
 * `ID` - unique identifier for data object
-
 * `verbose` (optional) - Defaults to one for obj.b_Length
 
 <br />
@@ -30,11 +29,8 @@ The Data class is used as an API for customized data formats and processing. Bec
 > Method for adding data to the mi_data object.
 
 * `data` - data matrix containing the appropriate data type
-
 * `dataInfo` - String containing the file name
-
 * `Fs` - sampling frequency of the data in Hz > 0
-
 * `dataName` (optional) - string containing name for the data. Cannot start with a number, defaults to empty string
 
 <br />
