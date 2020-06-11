@@ -11,6 +11,7 @@ The Data class is used as an API for customized data formats and processing. Bec
 
 `verbose` - level of output for progress and troubleshooting/debugging 
 
+
 ### METHODS
 
 #### obj = mi_data(ID, varargin)
@@ -20,6 +21,7 @@ The Data class is used as an API for customized data formats and processing. Bec
 * `verbose` (optional) - Defaults to one for obj.b_Length
 
 > Default constructor for mi_data object. Initializes obj.data to be an empty struct and obj.Fs to -1 until obj.add_data(...) is called.
+
 
 #### add_data(obj, data, dataInfo, Fs, varargin)
 
@@ -33,14 +35,16 @@ The Data class is used as an API for customized data formats and processing. Bec
 
 > Method for adding data to the mi_data object.
 
+
 ### r = get_data(obj, varargin)
 
 * `name` - string/char used to name the output. defaulted to 'noname'.
 
 > Method that returns obj.data of the mi_data object.
 
+
 # INHERITED CLASSES
 
-## [mi_data_behavior](https://github.com/neuRowsATL/ContinuousMIEstimation/wiki/Objects-%7C-Behavior-Data)
+### [mi_data_behavior](https://github.com/neuRowsATL/ContinuousMIEstimation/wiki/Objects-%7C-Behavior-Data)
 
-## [mi_data_neural](https://github.com/neuRowsATL/ContinuousMIEstimation/wiki/Objects-%7C-Neural-Data)
+### [mi_data_neural](https://github.com/neuRowsATL/ContinuousMIEstimation/wiki/Objects-%7C-Neural-Data)
