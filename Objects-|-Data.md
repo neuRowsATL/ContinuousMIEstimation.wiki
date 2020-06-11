@@ -15,7 +15,7 @@ The Data class is used as an API for customized data formats and processing. Bec
 
 ### METHODS
 
-#### obj = mi_data(ID, varargin)
+### obj = mi_data(ID, varargin)
 
 * `ID` - unique identifier for data object
 
@@ -25,7 +25,7 @@ The Data class is used as an API for customized data formats and processing. Bec
 
 <br />
 
-#### add_data(obj, data, dataInfo, Fs, varargin)
+### add_data(obj, data, dataInfo, Fs, varargin)
 
 * `data` - data matrix containing the appropriate data type
 
