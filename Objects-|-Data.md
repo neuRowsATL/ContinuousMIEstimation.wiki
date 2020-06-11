@@ -47,7 +47,7 @@ The Data class is used as an API for customized data formats and processing. Bec
 
 <br />
 
-# INHERITED CLASSES
+## INHERITED CLASSES
 
 ### [mi_data_behavior](https://github.com/neuRowsATL/ContinuousMIEstimation/wiki/Objects-%7C-Behavior-Data)
 
