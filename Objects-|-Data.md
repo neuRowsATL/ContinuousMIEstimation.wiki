@@ -3,43 +3,41 @@ The Data class is used as an API for customized data formats and processing. Bec
 # mi_data
 ### PROPERTIES
 
-`ID`: unique identifier for data object
+`ID` - unique identifier for data object
 
-`data`: array of data
+`data` - array of data
 
-`Fs`: sampling rate in Hz
+`Fs` - sampling rate in Hz
 
-`verbose`: level of output for progress and troubleshooting/debugging 
+`verbose` - level of output for progress and troubleshooting/debugging 
 
 ### METHODS
 
 #### obj = mi_data(ID, varargin)
 
-* `ID`: unique identifier for data object
+* `ID` - unique identifier for data object
 
-* `verbose` (optional): Defaults to one for obj.b_Length
+* `verbose` (optional) - Defaults to one for obj.b_Length
 
 > Default constructor for mi_data object. Initializes obj.data to be an empty struct and obj.Fs to -1 until obj.add_data(...) is called.
 
-`add_data(obj, data, dataInfo, Fs, varargin)`: Method for adding data to the mi_data object
+#### add_data(obj, data, dataInfo, Fs, varargin)
 
-### Required Inputs
+* `data` - data matrix containing the appropriate data type
 
-`data`: data matrix containing the appropriate data type
+* `dataInfo` - String containing the file name
 
-`dataInfo`: String containing the file name
+* `Fs` - sampling frequency of the data in Hz > 0
 
-`Fs`: sampling frequency of the data in Hz > 0
+* `dataName` (optional) - string containing name for the data. Cannot start with a number, defaults to empty string
 
-### Optional Inputs
+> Method for adding data to the mi_data object.
 
-`dataName`: string containing name for the data. Cannot start with a number, defaults to empty string
+### r = get_data(obj, varargin)
 
-`r = get_data(obj, varargin)`: Method that returns obj.data of the mi_data object
+* `name` - string/char used to name the output. defaulted to 'noname'.
 
-### Optional Inputs
-
-`name`: string/char used to name the output. defaulted to 'noname'.
+> Method that returns obj.data of the mi_data object.
 
 # INHERITED CLASSES
 
