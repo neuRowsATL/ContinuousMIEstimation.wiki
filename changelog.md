@@ -3,7 +3,7 @@
 ### v2.0.3 `dev`
 * Refined k-value selection method: audits only necessary if recommended by algorithm.
 
-### v2.0.2 `dev`
+### v2.0.2
 * Updated k-value selection method
 * Updated calc_isi_isi to support new version of pipeline (previously incomplete)
 * Edited check for cycle spike counts to avoid error of dropping outlier cycles
