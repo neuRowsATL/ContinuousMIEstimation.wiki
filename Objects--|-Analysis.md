@@ -56,6 +56,48 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 # Inherited Classes
 ## calc_count_behav
+### PROPERTIES
+    `b_timeBase`:
+
+    `feature`:
+
+    `start`:
+
+    `dur`:
+
+    `nSamp`:
+
+    `nPC`:
+
+### METHODS
+`obj = calc_count_behav(objData, objBehav, varNames, varargin)`: default constructor
+
+    **REQUIRED INPUTS**
+
+    `objData`
+
+    `objBehav`
+
+    `varNames`
+
+    *OPTIONAL INPUTS**
+
+    `b_timeBase`: string format for time. Either "time" or "phase", defaulted to "phase"
+
+    `feature`: string containing desired feature. Either "raw', 'pca', or 'residual'. Defaulted to 
+    'residual'
+
+    `start`: numeric value indicating that must correspond with the b_timeBase. Either in radians (0 to 
+    2pi) or ms (integer). Defaulted to pi/2.
+
+    `dur`: numeric value indicating the duration corresponding with b_timeBase. Either in radians (o to 
+    2pi) or ms (integer). Defaulted to pi
+
+    `nSamp`: integer indicating the number of samples. Defaulted to 11
+
+    `nPC`: integer indicating the number of principle components used. Defaulted to 3
+
+`buildMIs(obj)`
 
 ## calc_count_count
 
