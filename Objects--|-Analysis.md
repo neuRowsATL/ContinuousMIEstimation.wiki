@@ -1,60 +1,75 @@
 The mi_analysis class is used as the basis for analysis objects that can handle data groupings and keeping track of mutual information estimates. Because different analyses may require different data metrics and different ways of grouping data, the mi_analysis class and its inherited classes are intended to provide the foundation and flexibility to adapt the library to your analysis needs.
 
 ## mi_analysis
-**PROPERTIES**
+### PROPERTIES
 
-`varNames`: indicates which data(s) to pull
+* `varNames`: indicates which data(s) to pull
 
-`objData`: reference to which data object to pull from 
+* `objData`: reference to which data object to pull from 
 
-`objBehav`: reference to which behaviour object to pull from (optional)
+* `objBehav`: reference to which behaviour object to pull from (optional)
 
-`arrMIcore`: reference to to MIcore object
+* `arrMIcore`: reference to to MIcore object
 
-`sim_manager`: reference to the sim_manager object
+* `sim_manager`: reference to the sim_manager object
 
-`append`: specify whether to re-run analysis or just for k-values that have not been previously included
+* `append`: specify whether to re-run analysis or just for k-values that have not been previously included
 
-`verbose`: level of output for progress and troubleshooting/debugging
+* `verbose`: level of output for progress and troubleshooting/debugging
 
-`notes`: indicates how much data has been omitted (optional)
+* `notes`: indicates how much data has been omitted (optional)
 
-`reparam`: indicates whether to re-parameterize 
+* `reparam`: indicates whether to re-parameterize 
 
-**METHODS**
+<br />
 
-`obj = mi_analysis(objData, objBehav, varNames, varargin)`: Default constructor mi_analysis object
+### METHODS
 
-    **REQUIRED INPUTS**
+### obj = mi_analysis(objData, objBehav, varNames, varargin)
 
-    `objData`: reference to mi_data object
+> Default constructor mi_analysis object
 
-    `objBehav`: reference to mi_data object. Specified to be a behaviour type data object 
+* `objData`: reference to mi_data object
 
-    `varNames`: cell array of strings
+* `objBehav`: reference to mi_data object. Specified to be a behaviour type data object 
 
-    `append`: logical value, defaulted to true
+* `varNames`: cell array of strings
 
-    `verbose`: integer value, defaulted to 1  
+* `append`: logical value, defaulted to true
 
-    `reparam`: integer value, defaulted to 2 
+* `verbose`: integer value, defaulted to 1  
 
-    Initializes an empty arrMIcore and sim_manager.
+* `reparam`: integer value, defaulted to 2 
 
-`buildMIs(obj, mi_data)`: Populates the arrMIcore given a data object
+<br />
 
-    **Required Inputs**
-    
-    `mi_data`: data used to populate the arrMIcore
+### buildMIs(obj, mi_data) 
 
-`calcMIs(obj)`: calls run_sims() on the obj.sim_manager
+> Populates the arrMIcore given a data object
 
-`getMIs(obj)`: retrieves MI values from the core object and stores them in arrMICore
+* `mi_data`: data used to populate the arrMIcore
 
-`r = returnMIs(obj)`: Returns the MI estimates and error in r.mi and r.err
+<br />
 
+### calcMIs(obj) 
 
-# Inherited Classes
+> Calls run_sims() on the obj.sim_manager
+
+<br />
+
+### getMIs(obj) 
+
+> Retrieves MI values from the core object and stores them in arrMICore
+
+<br />
+
+### r = returnMIs(obj) 
+
+> Returns the MI estimates and error in r.mi and r.err
+
+<br />
+
+## Inherited Classes
 ## calc_count_behav
 ### PROPERTIES
     `b_timeBase`:
