@@ -21,6 +21,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 * `reparam`: indicates whether to re-parameterize 
 
+* `k_audited = 'No'`: indicates whether the k-values have been manually audited
+
 <br />
 
 ### METHODS
@@ -35,11 +37,11 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 * `varNames`: cell array of strings
 
-* `append`: logical value, defaulted to true
+* `append` (optional): logical value, defaulted to true
 
-* `verbose`: integer value, defaulted to 1  
+* `verbose` (optional): integer value, defaulted to 1  
 
-* `reparam`: integer value, defaulted to 2 
+* `reparam` (optional): integer value, defaulted to 2 
 
 <br />
 
@@ -66,6 +68,12 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 ### r = returnMIs(obj) 
 
 > Returns the MI estimates and error in r.mi and r.err
+
+<br />
+
+### auditKs(obj)
+
+> Go through each subgroup and determine if a K value was automatically selected
 
 <br />
 
