@@ -77,12 +77,10 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 <br />
 
-## Inherited Classes
+# Inherited Classes
 
-### calc_count_behav
-
-#### PROPERTIES
-    
+## calc_count_behav
+  
 * `b_timeBase`:
 * `feature`:
 * `start`:
