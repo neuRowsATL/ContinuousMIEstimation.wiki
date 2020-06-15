@@ -109,6 +109,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 ### `buildMIs(obj)`
 
 <br />
+
 ## calc_count_count
 
 ## calc_count_count_behav
