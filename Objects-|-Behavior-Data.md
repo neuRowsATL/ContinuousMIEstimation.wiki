@@ -50,13 +50,9 @@ The default class for behavioral data provides a shell of methods and properties
 
 * This class currently has no properties specified, but it inherits from mi_data_behavior. So the behavior functions are filled in here. 
 
-<br />
-
 ### METHODS
 
 ### obj = mi_data_pressure(ID, varargin)
-
-<br />
 
 ### set_data_files(obj, arrDataFiles, varargin)
 
@@ -67,3 +63,4 @@ The default class for behavioral data provides a shell of methods and properties
 * `strFldrPath` (optional) - string path to where data files are saved
 
 <br />
+
