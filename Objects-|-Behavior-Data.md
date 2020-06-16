@@ -45,15 +45,25 @@ The default class for behavioral data provides a shell of methods and properties
 # Inherited Classes
 
 ## mi_data_pressure
-**PROPERTIES**
+
+### PROPERTIES
 
 * This class currently has no properties specified, but it inherits from mi_data_behavior. So the behavior functions are filled in here. 
 
-**METHODS**
+<br />
 
-`set_source(obj,obj_files)`: This sets the obj.raw_source property. 
+### METHODS
 
-`calc_cycles(obj, method)`:
+### obj = mi_data_pressure(ID, varargin)
 
-    
-`r = get_feature(obj, format)` :
+<br />
+
+### set_data_files(obj, arrDataFiles, varargin)
+
+> Sets files for data to be pulled from
+
+* `arrDataFiles` - cell array of strings containing data file names
+
+* `strFldrPath` (optional) - string path to where data files are saved
+
+<br />
