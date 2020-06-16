@@ -1,29 +1,49 @@
 The default class for behavioral data provides a shell of methods and properties to calculate cycle times and store behavioral cycle data.
 
-## mi_data_behavior
-**PROPERTIES**
+# mi_data_behavior
 
-`raw_source`: array or struct of raw files and data information 
+### PROPERTIES
 
-`cycleMethod`: method used to calculate cycle times
+* `rawBehav` - struct of raw behavior data and information
+* `arrFiles` - list of files with raw behavioral data
+* `strFldr` - path to where the data files are saved
 
-`cycleTimes`: cycle onset times
+<br />
 
-`verbose`: boolean flag used to track progress and errors
+### METHODS
 
-**METHODS** 
+### obj = mi_data_behavior(ID, varargin)
 
-`obj = mi_data_behvavior(varargin)`
+> Inherited from mi_data
 
-    Just sets verbose using inputParser. 
+<br />
 
-`set_source()`
+### add_cycleTimes(obj, data, dataInfo, Fs, varargin)
 
-`calc_cycles()`
+> Inherited from mi_data.add_data() with dataName = 'cycleTimes')
 
-`get_feature()`
+<br />
+
+### build_behav(obj)
+
+> Pull waveform data from data files according to data/cyleTimes
+
+<br />
+
+### r = get_behav(obj)
+
+> Return behavior data as a matrix of raw waveform/PCA/ICA/etc.
+
+<br />
+
+### r = get_cycleTimes(obj) 
+
+> Returns behavior cycle times as matrix of on/off pairs. Calls mi_data.get_data() with name 'cycleTimes'
+
+<br />
 
 # Inherited Classes
+
 ## mi_data_pressure
 **PROPERTIES**
 
