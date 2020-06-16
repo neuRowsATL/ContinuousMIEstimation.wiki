@@ -31,17 +31,17 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 > Default constructor mi_analysis object
 
-* `objData`: reference to mi_data object
+* `objData` - reference to mi_data object
 
-* `objBehav`: reference to mi_data object. Specified to be a behaviour type data object 
+* `objBehav` - reference to mi_data object. Specified to be a behaviour type data object 
 
-* `varNames`: cell array of strings
+* `varNames` - cell array of strings
 
-* `append` (optional): logical value, defaulted to true
+* `append` (optional) - logical value, defaulted to true
 
-* `verbose` (optional): integer value, defaulted to 1  
+* `verbose` (optional) - integer value, defaulted to 1  
 
-* `reparam` (optional): integer value, defaulted to 2 
+* `reparam` (optional) - integer value, defaulted to 2 
 
 <br />
 
@@ -97,12 +97,12 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `objData`
 * `objBehav`
 * `varNames`
-* `b_timeBase`: string format for time. Either "time" or "phase", defaulted to "phase"
-* `feature`: string containing desired feature. Either "raw', 'pca', or 'residual'. Defaulted to 'residual'
-* `start`: numeric value indicating that must correspond with the b_timeBase. Either in radians (0 to 2pi) or ms (integer). Defaulted to pi/2.
-* `dur`: numeric value indicating the duration corresponding with b_timeBase. Either in radians (0 to 2pi) or ms (integer). Defaulted to pi
-* `nSamp`: integer indicating the number of samples. Defaulted to 11
-* `nPC`: integer indicating the number of principle components used. Defaulted to 3
+* `b_timeBase` (optional) - string format for time. Either "time" or "phase", defaulted to "phase"
+* `feature` (optional) - string containing desired feature. Either "raw', 'pca', or 'residual'. Defaulted to 'residual'
+* `start` (optional) - numeric value indicating that must correspond with the b_timeBase. Either in radians (0 to 2pi) or ms (integer). Defaulted to pi/2.
+* `dur` (optional) - numeric value indicating the duration corresponding with b_timeBase. Either in radians (0 to 2pi) or ms (integer). Defaulted to pi
+* `nSamp` (optional) - integer indicating the number of samples. Defaulted to 11
+* `nPC` (optional) - integer indicating the number of principle components used. Defaulted to 3
 
 <br />
 
