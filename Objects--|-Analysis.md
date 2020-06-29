@@ -116,6 +116,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 ### obj = calc_count_count(objData, objBehav, varNames, varargin)
 
+> Default constructor
+
 ### buildMIs(obj)
 
 > Method that populates the arrMIcore
@@ -162,6 +164,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 ### METHODS
 
 ### obj = calc_isi_isi(objData, objBehav, varNames, varargin)
+
 > Default constructor
 
 * `objData`
@@ -192,6 +195,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 ### obj = calc_timing_behav(objData, objBehav, varNames, varargin)
 
+> Default constructor
+
 * `objData`
 * `objBehav`
 * `varNames`
@@ -217,6 +222,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 ### obj = calc_timing_count(objData, objBehav, varNames, varargin)
 
+> Default constructor 
+
 * `objData`
 * `objBehav`
 * `varNames`
@@ -239,6 +246,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `nPC`
 
 ### obj = calc_timing_behav(objData, objBehav, varNames, varargin)
+
+> Default constructor 
 
 * `objData`
 * `objBehav`
@@ -277,6 +286,20 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 <br />
 
 ## calc_timing_timing_behav
+
+* `n_timeBase`
+* `b_timeBase`
+* `feature`
+* `start`
+* `dur`
+* `nSamp`
+* `nPC`
+
+### METHODS
+
+### obj = calc_timing_timing_behav(objData, objBehav, varNames, varargin)
+
+> Default constructor 
 
 * `objData`
 * `objBehav`
