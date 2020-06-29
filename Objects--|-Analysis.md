@@ -104,7 +104,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `nSamp` (optional) - integer indicating the number of samples. Defaulted to 11
 * `nPC` (optional) - integer indicating the number of principle components used. Defaulted to 3
 
-### `buildMIs(obj)`
+### buildMIs(obj)
 
 <br />
 
@@ -212,7 +212,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `varNames`
 * `n_timeBase` (optional) - string containing time format. Either "time" or "phase", defaulted to "time"
 
-# buildMIs() 
+### buildMIs(obj) 
 
 <br />
 
@@ -256,7 +256,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `varNames`
 * `n_timeBase` (optional) - string containing time format. Either "time" or "phase", defaulted to "time"
 
-# buildMIs() 
+### buildMIs(obj) 
 
 <br />
 
