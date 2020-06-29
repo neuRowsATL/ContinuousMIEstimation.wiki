@@ -106,6 +106,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 ### buildMIs(obj)
 
+> Method that populates the arrMIcore
+
 <br />
 
 ## calc_count_count
@@ -115,6 +117,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 ### obj = calc_count_count(objData, objBehav, varNames, varargin)
 
 ### buildMIs(obj)
+
+> Method that populates the arrMIcore
 
 <br />
 
@@ -144,6 +148,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 ### buildMIs(obj)
 
+> Method that populates the arrMIcore
+
 <br /> 
 
 ## calc_isi_isi
@@ -167,6 +173,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `shuffle` (optional) - boolean value for shuffling, defaulted to false
 
 ### buildMIs(obj)
+
+> Method that populates the arrMIcore
 
 <br /> 
 
@@ -197,6 +205,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 ### buildMIs(obj)
 
+> Method that populates the arrMIcore
+
 <br />
 
 ## calc_timing_count
@@ -213,6 +223,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `n_timeBase` (optional) - string containing time format. Either "time" or "phase", defaulted to "time"
 
 ### buildMIs(obj) 
+
+> Method that populates the arrMIcore
 
 <br />
 
@@ -241,6 +253,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 ### buildMIs(obj)
 
+> Method that populates the arrMIcore
+
 <br />
 
 ## calc_timing_timing
@@ -258,6 +272,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 ### buildMIs(obj) 
 
+> Method that populates the arrMIcore
+
 <br />
 
 ## calc_timing_timing_behav
@@ -274,5 +290,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `nPC` (optional) - integer indicating the number of principle components used. Defaulted to 3
 
 ### buildMIs(obj)
+
+> Method that populates the arrMIcore
 
 <br />
