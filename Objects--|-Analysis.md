@@ -104,24 +104,175 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `nSamp` (optional) - integer indicating the number of samples. Defaulted to 11
 * `nPC` (optional) - integer indicating the number of principle components used. Defaulted to 3
 
-<br />
-
 ### `buildMIs(obj)`
 
 <br />
 
 ## calc_count_count
 
+### METHODS
+
+### obj = calc_count_count(objData, objBehav, varNames, varargin)
+
+### buildMIs(obj)
+
+<br />
+
 ## calc_count_count_behav
+
+*`b_timeBase`
+*`feature`
+*`start`
+*`dur`
+*`nSamp`
+*`nPC`
+
+### METHODS
+
+### obj = calc_count_count_behav(objData, objBehav, varNames, varargin)
+> Default constructor
+
+*`objData`
+*`objBehav`
+*`varNames`
+* `b_timeBase` (optional) - string format for time. Either "time" or "phase", defaulted to "phase"
+* `feature` (optional) - string containing desired feature. Either "raw', 'pca', or 'residual'. Defaulted to 'residual'
+* `start` (optional) - numeric value indicating that must correspond with the b_timeBase. Either in radians (0 to 2pi) or ms (integer). Defaulted to pi/2.
+* `dur` (optional) - numeric value indicating the duration corresponding with b_timeBase. Either in radians (0 to 2pi) or ms (integer). Defaulted to pi
+* `nSamp` (optional) - integer indicating the number of samples. Defaulted to 11
+* `nPC` (optional) - integer indicating the number of principle components used. Defaulted to 3
+
+### buildMIs(obj)
+
+<br /> 
 
 ## calc_isi_isi
 
+*`isi_cutoff` - cutoff in ms
+*`isi_offset` - number of ISIs to offset
+*`noise` - standard deviation of noise to add to isi in ms
+*`shuffle` - boolean value whether to run code on mixed up spike times
+
+### METHODS
+
+### obj = calc_isi_isi(objData, objBehav, varNames, varargin)
+> Default constructor
+
+*`objData`
+*`objBehav`
+*`varNames`
+*`isi_cutoff` (optional) - integer in ms units for cutoff, defaulted to 200
+*`isi_offset` (optional) - integer in ms units for offset, defaulted to 1
+*`noise` (optional) - number quantity in ms units for noise, defaulted to 0
+*`shuffle` (optional) - boolean value for shuffling, defaulted to false
+
+### buildMIs(obj)
+
+<br /> 
+
 ## calc_timing_behav
+
+*`n_timeBase`
+*`b_timeBase`
+*`feature`
+*`start`
+*`dur`
+*`nSamp`
+*`nPC`
+
+### METHODS 
+
+### obj = calc_timing_behav(objData, objBehav, varNames, varargin)
+
+*`objData`
+*`objBehav`
+*`varNames`
+*`n_timeBase` (optional) - string containing time format. Either "time" or "phase", defaulted to "time"
+*`b_timeBase` (optional) - string containing time format. Either "time" or "phase", defaulted to "phase"
+* `feature` (optional) - string containing desired feature. Either "raw', 'pca', or 'residual'. Defaulted to 'residual'
+* `start` (optional) - numeric value indicating that must correspond with the b_timeBase. Either in radians (0 to 2pi) or ms (integer). Defaulted to pi/2.
+* `dur` (optional) - numeric value indicating the duration corresponding with b_timeBase. Either in radians (0 to 2pi) or ms (integer). Defaulted to pi
+* `nSamp` (optional) - integer indicating the number of samples. Defaulted to 11
+* `nPC` (optional) - integer indicating the number of principle components used. Defaulted to 3
+
+### buildMIs(obj)
+
+<br />
 
 ## calc_timing_count
 
+*`n_timeBase`
+
+### METHODS
+
+### obj = calc_timing_count(objData, objBehav, varNames, varargin)
+
+*`objData`
+*`objBehav`
+*`varNames`
+*`n_timeBase` (optional) - string containing time format. Either "time" or "phase", defaulted to "time"
+
+# buildMIs() 
+
+<br />
+
 ## calc_timing_count_behav
+
+*`n_timeBase`
+*`b_timeBase`
+*`feature`
+*`start`
+*`dur`
+*`nSamp`
+*`nPC`
+
+### obj = calc_timing_behav(objData, objBehav, varNames, varargin)
+
+*`objData`
+*`objBehav`
+*`varNames`
+*`n_timeBase` (optional) - string containing time format. Either "time" or "phase", defaulted to "time"
+*`b_timeBase` (optional) - string containing time format. Either "time" or "phase", defaulted to "phase"
+* `feature` (optional) - string containing desired feature. Either "raw', 'pca', or 'residual'. Defaulted to 'residual'
+* `start` (optional) - numeric value indicating that must correspond with the b_timeBase. Either in radians (0 to 2pi) or ms (integer). Defaulted to pi/2.
+* `dur` (optional) - numeric value indicating the duration corresponding with b_timeBase. Either in radians (0 to 2pi) or ms (integer). Defaulted to pi
+* `nSamp` (optional) - integer indicating the number of samples. Defaulted to 11
+* `nPC` (optional) - integer indicating the number of principle components used. Defaulted to 3
+
+### buildMIs(obj)
+
+<br />
 
 ## calc_timing_timing
 
+*`n_timeBase`
+
+### METHODS
+
+### obj = calc_timing_count(objData, objBehav, varNames, varargin)
+
+*`objData`
+*`objBehav`
+*`varNames`
+*`n_timeBase` (optional) - string containing time format. Either "time" or "phase", defaulted to "time"
+
+# buildMIs() 
+
+<br />
+
 ## calc_timing_timing_behav
+
+*`objData`
+*`objBehav`
+*`varNames`
+*`n_timeBase` (optional) - string containing time format. Either "time" or "phase", defaulted to "time"
+*`b_timeBase` (optional) - string containing time format. Either "time" or "phase", defaulted to "phase"
+* `feature` (optional) - string containing desired feature. Either "raw', 'pca', or 'residual'. Defaulted to 'residual'
+* `start` (optional) - numeric value indicating that must correspond with the b_timeBase. Either in radians (0 to 2pi) or ms (integer). Defaulted to pi/2.
+* `dur` (optional) - numeric value indicating the duration corresponding with b_timeBase. Either in radians (0 to 2pi) or ms (integer). Defaulted to pi
+* `nSamp` (optional) - integer indicating the number of samples. Defaulted to 11
+* `nPC` (optional) - integer indicating the number of principle components used. Defaulted to 3
+
+### buildMIs(obj)
+
+<br />
