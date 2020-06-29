@@ -4,6 +4,7 @@
 * Added function to mi_analysis to manually enter k values.
 * Added a set_seed property to mi_ksg_core to track whether seed was set. Property defaults to false.
 * Added a check in mi_analysis to see if there is enough data to analyze after splitting into timing subgroups.
+* Added density map for calc_count_count plots
 
 ### v2.0.3 `dev`
 * Refined k-value selection method: audits only necessary if recommended by algorithm.
