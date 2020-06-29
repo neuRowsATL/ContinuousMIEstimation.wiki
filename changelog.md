@@ -6,7 +6,7 @@
 * Added a check in mi_analysis to see if there is enough data to analyze after splitting into timing subgroups.
 * Added density map for calc_count_count plots
 
-### v2.0.3 `dev`
+### v2.0.3 
 * Refined k-value selection method: audits only necessary if recommended by algorithm.
 
 ### v2.0.2
