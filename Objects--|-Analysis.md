@@ -41,7 +41,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 * `verbose` (optional) - integer value, defaulted to 1  
 
-* `reparam` (optional) - integer value, defaulted to 2 
+* `reparam` (optional) - logical value, defaulted to false
 
 <br />
 
