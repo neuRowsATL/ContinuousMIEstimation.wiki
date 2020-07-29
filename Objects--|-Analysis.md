@@ -61,19 +61,19 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 ### getMIs(obj) 
 
-> Retrieves MI values from the core object and stores them in arrMICore
+> Attempts to automatically select K value for each subgroup.  Retrieves MI values from the core object and stores them in arrMICore according to K selection. 
 
 <br />
 
 ### r = returnMIs(obj) 
 
-> Returns the MI estimates and error in r.mi and r.err
+> Returns the MI estimates and error in r.mi and r.err 
 
 <br />
 
 ### auditKs(obj)
 
-> Go through each subgroup and determine if a K value was automatically selected
+> Go through each subgroup and determine if a K value was automatically selected. Allows user to manually enter K value for all subgroups without an auto-selected K value.
 
 <br />
 
