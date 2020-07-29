@@ -1,5 +1,12 @@
 > This changelog reflects edits that have been pushed to the master branch unless otherwise noted
 
+### v2.0.5 `dev`
+* Added audit plot functionality for multi dim data using pca in mi_ksg_viz.
+* Added color map joint dist plots for spike count joint histogram audit plots in mi_ksg_viz.
+* Added input parser to mi_ksg_sims.
+* Added raster plot function to mi_ksg_viz.
+* Added accessory script to make k dependence/data fraction plots. 
+
 ### v2.0.4 `dev`
 * Added function to mi_analysis to manually enter k values.
 * Added a set_seed property to mi_ksg_core to track whether seed was set. Property defaults to false.
