@@ -1,6 +1,7 @@
 > This changelog reflects edits that have been pushed to the master branch unless otherwise noted
 
-### v2.0.5 `dev`
+### v2.0.5 - July 29, 2020 `master` `qa` `dev`
+
 * Added audit plot functionality for multi dim data using pca in mi_ksg_viz.
 * Added color map joint dist plots for spike count joint histogram audit plots in mi_ksg_viz.
 * Added input parser to mi_ksg_sims.
@@ -8,7 +9,7 @@
 * Added accessory script to make k dependence/data fraction plots. 
 * Example data and scripts available in Example folders
 
-### v2.0.4 `dev`
+### v2.0.4
 * Added function to mi_analysis to manually enter k values.
 * Added a set_seed property to mi_ksg_core to track whether seed was set. Property defaults to false.
 * Added a check in mi_analysis to see if there is enough data to analyze after splitting into timing subgroups.
@@ -22,7 +23,7 @@
 * Updated calc_isi_isi to support new version of pipeline (previously incomplete)
 * Edited check for cycle spike counts to avoid error of dropping outlier cycles
 
-### v2.0.1 `master` `qa`
+### v2.0.1 
 * Added functionality to core/sims classes to append data to existing simulations that have been completed or to run all data together
 * Updated code to automate k-value optimization
 
