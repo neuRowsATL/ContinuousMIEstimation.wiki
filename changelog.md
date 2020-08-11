@@ -6,6 +6,7 @@
 * Added input parser to mi_ksg_sims.
 * Added raster plot function to mi_ksg_viz.
 * Added accessory script to make k dependence/data fraction plots. 
+* Example data and scripts available in Example folders
 
 ### v2.0.4 `dev`
 * Added function to mi_analysis to manually enter k values.
