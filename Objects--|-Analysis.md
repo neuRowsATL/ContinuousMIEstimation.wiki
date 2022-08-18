@@ -116,6 +116,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 ## calc_count_count
 
+* `discard_omittedData` - logical value, defaulted to false
+
 ### METHODS
 
 ### obj = calc_count_count(objData, objBehav, varNames, varargin)
@@ -194,6 +196,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `dur`
 * `nSamp`
 * `nPC`
+* `discard_omittedData`
 
 ### METHODS 
 
@@ -211,6 +214,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `dur` (optional) - numeric value indicating the duration corresponding with b_timeBase. Either in radians (0 to 2pi) or ms (integer). Defaulted to pi
 * `nSamp` (optional) - integer indicating the number of samples. Defaulted to 11
 * `nPC` (optional) - integer indicating the number of principle components used. Defaulted to 3
+* `discard_omittedData` - boolean value indicating if data had to be discarded. Defaulted to true
 
 ### buildMIs(obj)
 
