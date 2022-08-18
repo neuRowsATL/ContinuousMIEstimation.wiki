@@ -45,6 +45,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 * `reparam` (optional) - logical value, defaulted to false
 
+* `cycle_select` - integer value, defaulted to -1
+
 <br />
 
 ### buildMIs(obj, mi_data) 
