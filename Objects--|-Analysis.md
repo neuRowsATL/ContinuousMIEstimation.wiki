@@ -123,6 +123,9 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 ### obj = calc_count_count(objData, objBehav, varNames, varargin)
 
 > Default constructor
+* `objData`
+* `objBehav`
+* `varNames`
 
 ### buildMIs(obj)
 
