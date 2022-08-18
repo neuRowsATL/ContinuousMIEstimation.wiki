@@ -228,6 +228,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 ## calc_timing_count
 
 * `n_timeBase`
+* `discard_omittedData` 
 
 ### METHODS
 
@@ -239,6 +240,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `objBehav`
 * `varNames`
 * `n_timeBase` (optional) - string containing time format. Either "time" or "phase", defaulted to "time"
+* `discard_omittedData` - boolean value indicating if data had to be discarded. Defaulted to true
 
 ### buildMIs(obj) 
 
