@@ -23,6 +23,8 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 
 * `k_audited = 'No'`: indicates whether the k-values have been manually audited
 
+* `cycle_select`: indicates what cycles have been analyzed
+
 <br />
 
 ### METHODS
