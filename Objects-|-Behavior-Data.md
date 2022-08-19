@@ -7,6 +7,7 @@ The default class for behavioral data provides a shell of methods and properties
 * `rawBehav` - struct of raw behavior data and information
 * `arrFiles` - list of files with raw behavioral data
 * `strFldr` - path to where the data files are saved
+* `cycle_select` - indicates what cycles have been analyzed
 
 <br />
 
