@@ -257,6 +257,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `dur`
 * `nSamp`
 * `nPC`
+* `discard_omittedData` 
 
 ### obj = calc_timing_behav(objData, objBehav, varNames, varargin)
 
@@ -272,6 +273,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `dur` (optional) - numeric value indicating the duration corresponding with b_timeBase. Either in radians (0 to 2pi) or ms (integer). Defaulted to pi
 * `nSamp` (optional) - integer indicating the number of samples. Defaulted to 11
 * `nPC` (optional) - integer indicating the number of principle components used. Defaulted to 3
+* `discard_omittedData` - boolean value indicating if data had to be discarded. Defaulted to true
 
 ### buildMIs(obj)
 
@@ -282,6 +284,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 ## calc_timing_timing
 
 * `n_timeBase`
+* `discard_omittedData` 
 
 ### METHODS
 
@@ -291,6 +294,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `objBehav`
 * `varNames`
 * `n_timeBase` (optional) - string containing time format. Either "time" or "phase", defaulted to "time"
+* `discard_omittedData` - boolean value indicating if data had to be discarded. Defaulted to true
 
 ### buildMIs(obj) 
 
@@ -307,6 +311,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `dur`
 * `nSamp`
 * `nPC`
+* `discard_omittedData` 
 
 ### METHODS
 
@@ -324,6 +329,7 @@ The mi_analysis class is used as the basis for analysis objects that can handle 
 * `dur` (optional) - numeric value indicating the duration corresponding with b_timeBase. Either in radians (0 to 2pi) or ms (integer). Defaulted to pi
 * `nSamp` (optional) - integer indicating the number of samples. Defaulted to 11
 * `nPC` (optional) - integer indicating the number of principle components used. Defaulted to 3
+* `discard_omittedData` - boolean value indicating if data had to be discarded. Defaulted to true
 
 ### buildMIs(obj)
 
