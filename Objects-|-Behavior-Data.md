@@ -64,10 +64,13 @@ The default class for behavioral data provides a shell of methods and properties
 * `strFldrPath` (optional) - string path to where data files are saved
 
 ### build_behavior(obj)
+> Process behavior pulls data to build raw waveform matrix
 
 ### [filterData] = filterBehavior(obj, behavior, cycleFreq, filterFreq)
+> Prepares the raw behavioral data for analysis
 
 ### r = get_behavior(obj, timeBase, feature, start, dur, nSamp, varargin)
+> Returns different features of behavior cycles after processing raw waveform matrix data
 
 <br />
 
