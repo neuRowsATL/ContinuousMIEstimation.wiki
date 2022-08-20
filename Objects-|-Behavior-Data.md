@@ -68,9 +68,18 @@ The default class for behavioral data provides a shell of methods and properties
 
 ### [filterData] = filterBehavior(obj, behavior, cycleFreq, filterFreq)
 > Prepares the raw behavioral data for analysis
+* `behavior`
+* `cycleFreq`
+* `filterFreq`
 
 ### r = get_behavior(obj, timeBase, feature, start, dur, nSamp, varargin)
 > Returns different features of behavior cycles after processing raw waveform matrix data
+* `timeBase`
+* `feature`
+* `start`
+* `dur`
+* `nSamp`
+* `varagin`
 
 <br />
 
