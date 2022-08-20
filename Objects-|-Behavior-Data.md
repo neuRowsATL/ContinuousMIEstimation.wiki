@@ -74,11 +74,11 @@ The default class for behavioral data provides a shell of methods and properties
 
 ### r = get_behavior(obj, timeBase, feature, start, dur, nSamp, varargin)
 > Returns different features of behavior cycles after processing raw waveform matrix data
-* `timeBase`
-* `feature`
-* `start`
-* `dur`
-* `nSamp`
+* `timeBase`(optional) - string containing time format. Either "time" or "phase"
+* `feature`(optional) - string containing desired feature. Either "raw', 'pca', or 'residual'
+* `start`(optional) - numeric value indicating that must correspond with the b_timeBase. Either in radians (0 to 2pi) or ms (integer)
+* `dur`(optional) - numeric value indicating the duration corresponding with b_timeBase.  Either in *radians (0 to 2pi) or ms (integer)
+* `nSamp`(optional) - integer indicating the number of samples
 * `varagin`
 
 <br />
