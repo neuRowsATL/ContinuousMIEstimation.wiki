@@ -108,6 +108,16 @@ At the core of the library are two classes that manage the bookkeeping of mutual
 
 > Method to determine the best k-value to use 
 
+### r = get_opk_mi(obj)
+
+> Method that returns the mutual information and error of the optimal k value
+
+### r = get_singlek_mi(obj,k)
+
+> Method that returns the mutual information and error of a given k value
+
+* `k` - k value used for calculations
+
 <br />
 
 ### r = get_stabMat_dataFrac(obj, k)
