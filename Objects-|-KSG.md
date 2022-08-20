@@ -55,11 +55,13 @@ At the core of the library are two classes that manage the bookkeeping of mutual
 * `k_values` - array of k-values
 * `mi_data` - object holding the MI value, error estimate, data fraction, and k-value
 * `opt_k` - value of optimized k value; if -1, runs MI calculation without any error estimate
-* `data_fracs = 10` - number of data fractions 
+* `data_fracs = 10` - number of data fractions
+* `data_frac_stab_mat` - data fraction stability matrix for auditing
+* `k_val_stab_mat` - k value stability matrix for auditing 
 * `append` - Specify whether to re-run all analysis or just run analysis for k-values that have not been previously included 
 * `sim_obj` - sim_manager object
 * `set_seed = false` - Can manually set to true for troubleshooting purposes 
-
+* `analysis_failure` - Value changed if NaN value is returned for overall MI; defaulted to 'NONE'
 <br />
 
 ### METHODS
