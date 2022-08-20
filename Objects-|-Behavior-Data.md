@@ -63,5 +63,11 @@ The default class for behavioral data provides a shell of methods and properties
 
 * `strFldrPath` (optional) - string path to where data files are saved
 
+### build_behavior(obj)
+
+### [filterData] = filterBehavior(obj, behavior, cycleFreq, filterFreq)
+
+### r = get_behavior(obj, timeBase, feature, start, dur, nSamp, varargin)
+
 <br />
 
