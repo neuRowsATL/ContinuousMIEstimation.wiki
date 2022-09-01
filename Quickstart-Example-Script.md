@@ -1,3 +1,5 @@
+# How to Run the MATLAB Library
+
 In the folder `Example File and Scripts`, you will find three files: 
 * `20200422_bl21lb21_example_data.mat`
 * `Construct_dataObjs.m`
@@ -19,7 +21,7 @@ Steps for Running Analysis:
 9. After documenting your manually selected k values, in the command window, input `a_cc.aduitKs`. Then, manually enter k values for each subgroup for which the algorithm has failed to select a value. If there is a subgroup for which you have not selected a k value, you can type 'NONE'. Once you have finished manually selecting the k values, save the object with a different name that indicates that it has been audited. 
 10. After saving the object, in the command window, input `a_cc.returnMIs` to get the mutual information and error of the object.
 
-Criteria for K Selection:
+# Criteria for K Selection:
 
 ![Criteria for K Selection-01](https://user-images.githubusercontent.com/95668347/187983099-5d5f7b89-1c37-4bc0-8a06-b7bdc9aa99bc.png)
 ![Criteria for K Selection-02](https://user-images.githubusercontent.com/95668347/187983101-1e9b67da-8126-4d4b-a9fe-f3526b5b80c9.png)
