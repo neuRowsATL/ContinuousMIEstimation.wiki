@@ -1,1 +1,0 @@
-This is the homepage for the help menu for the GUI
