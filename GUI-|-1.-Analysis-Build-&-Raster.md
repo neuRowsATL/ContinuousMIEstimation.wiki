@@ -2,9 +2,9 @@
 ![](https://github.com/neuRowsATL/ContinuousMIEstimation/blob/f95d9c1fd0852df6937c6c61d67eaa75ae699d7f/ContinuousMIEstimation%20GUI%20Build.png)
 
 ## Pipeline for Build & Raster Visualization
-1. Provide an Analysis ID Tag to track the set of analyses. This parameter helps to keep data files, analysis objects, and summaries organized.
+1. Provide an `Analysis ID Tag` to track the set of analyses. This parameter helps to keep data files, analysis objects, and summaries organized.
 
-2. Select a working directory.
+2. Select a `Working Directory`.
 
 3. Select the neural data object -- neural data needs to be formatted as an mi_data_neural object prior to import. See ExampleFilesandScripts/Example Files and Scripts/Construct_dataObjs.mat for an example of how to format and generate neural data object.
 
