@@ -19,3 +19,6 @@
 6. Turn on the **marginal histograms** to visualize the distribution of each variable as a histogram.
 
 7. Click **"Update Plot"** to force the plot to update if it does not do so automagically.
+
+8. After confirming joint distributions of analysis objects and subgroups are consistent with the expected formatting. Click **"Calc Only"** in the "Run Analysis" pane of the left panel to run the KSG estimator algorithm for the selected analyses.
+> A prompt may ask where the KraskovStoegbauerGrassberger folder is located in order to run MIxnyn.exe. A parallel pool will automatically be generated to quickly run all required estimations of mutual information across all data fractions for each analysis object -- a single analysis object can require nearly 500 KSG estimations in order to achieve a stable result with error bars.
