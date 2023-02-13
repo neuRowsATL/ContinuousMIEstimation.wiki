@@ -17,6 +17,8 @@
 
 6. Specify any `criteria to omit subgroups` from the final estimate for mutual information using the "Select data to discard" listbox under the "Summary" tab in the right panel. Subgroups with no k-values selected and where a corresponding reason was specified will be omitted from the resulting measure of mutual information.
 
-> Mutual information measures are calculated by taking the KSG estimate of mutual information for each subgroup and multiplying it by the corresponding fraction of trials/cycles that are in that subgroup where the total number of trials/cycles is determined by the subgroups with k-values or reasons that are selected to be INCLUDED in the final estimate. Selecting reasons to omit data will reduce the overall number of trials/cycles that are included in the final estimate, thus increasing the relative weighting of each subgroup's mutual information. It is up to the user to justify inclusion/exclusion of data.
+> Mutual information measures are calculated by taking the KSG estimate of mutual information for each subgroup and multiplying it by the corresponding fraction of trials/cycles that are in that subgroup where the total number of trials/cycles is determined by the subgroups with k-values or reasons that are selected to be INCLUDED in the final estimate. Selecting reasons to omit data will reduce the overall number of trials/cycles that are included in the final estimate, thus increasing the relative weighting of each subgroup's mutual information.
+>
+> **It is up to the user to justify inclusion/exclusion of data.**
 
 7. Click **"Update Plot"** to force a re-plotting of the selected/formatted analysis objects.
