@@ -12,13 +12,19 @@
 
 5. Select the variables for analysis in the "Variables" listbox under the "Analysis" tab
 
-6. Select the analysis comparisons from the "Comparisons" listbox under the "Analysis" tab
+6. Select "Raster" from "Choose View" dropdown in the middle panel
 
-7. Specify any data formatting parameters including phase or feature for neural data and behavior data in the "Analysis" tab
+7. Select variables from the "Plot Variables" listbox.
 
-8. Specify any KSG algorithm parameters under the "KSG" tab, including: cycles to analyze, k-nearest neighbors to calculate, and data fractions.
+8. Specify whether variables should be plotted as a raster or timeline. A raster plot will use trial/cycle data from the behavior object to plot the trial/cycle # on the y-axis with data points within each trial/cycle scaled by phase. A timeline plot will organize data with the variable ID on the y-axis and the continuous time of the experiment on the x-axis.
 
-9. Specify any other parameters for analyses of interest including inter-spike interval and jitter parameters.
+9. Select the analysis comparisons from the "Comparisons" listbox under the "Analysis" tab
 
-10. Once analysis parameters have been set, click "Build ONLY" in the "Run Analysis" panel.
+10. Specify any data formatting parameters including phase or feature for neural data and behavior data in the "Analysis" tab
+
+11. Specify any KSG algorithm parameters under the "KSG" tab, including: cycles to analyze, k-nearest neighbors to calculate, and data fractions.
+
+12. Specify any other parameters for analyses of interest including inter-spike interval and jitter parameters.
+
+13. Once analysis parameters have been set, click "Build ONLY" in the "Run Analysis" panel.
 
