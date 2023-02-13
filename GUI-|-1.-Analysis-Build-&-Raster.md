@@ -1,3 +1,6 @@
+## Raster View to Verify Import
+> The raster and timeline views should be used to verify that the data objects were created correctly and to ensure that the data is formatted consistently between data objects. Look for "systemic" drifts or unexpected data points or data point patterns.
+
 ## Screenshot of Build & Raster View
 ![](https://github.com/neuRowsATL/ContinuousMIEstimation/blob/f95d9c1fd0852df6937c6c61d67eaa75ae699d7f/ContinuousMIEstimation%20GUI%20Build.png)
 
